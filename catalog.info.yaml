@@ -1,7 +1,7 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: mon-premier-composant
+  name: fist-backstage-bora
   description: "Ceci est un composant de test pour Backstage"
   labels:
     team: devops
